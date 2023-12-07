@@ -1,1 +1,1 @@
-t
+Remove PATRONS (PASTEBINE DEAD) why : fix crash startup
